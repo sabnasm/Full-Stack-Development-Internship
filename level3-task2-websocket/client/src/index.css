@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  background: #f0f2f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.chat-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.join-card, .chat-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.join-card h2, .chat-header h2 {
+  margin-top: 0;
+  color: #333;
+  text-align: center;
+}
+
+.join-card input, .chat-input input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.join-card input:focus, .chat-input input:focus {
+  border-color: #007bff;
+}
+
+.join-btn, .send-btn {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.join-btn:hover, .send-btn:hover {
+  background: #0056b3;
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.chat-header span {
+  font-size: 13px;
+  color: #28a745;
+  font-weight: 600;
+  background: #e6f4ea;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.messages-box {
+  height: 300px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 15px;
+  overflow-y: auto;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.message-bubble {
+  padding: 10px 14px;
+  border-radius: 10px;
+  max-width: 75%;
+  word-wrap: break-word;
+  font-size: 14px;
+}
+
+.message-bubble.incoming {
+  background: #e4e6eb;
+  align-self: flex-start;
+  color: #333;
+}
+
+.message-bubble.outgoing {
+  background: #007bff;
+  align-self: flex-end;
+  color: white;
+}
+
+.msg-user {
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 3px;
+  opacity: 0.8;
+}
+
+.chat-input {
+  display: flex;
+  gap: 8px;
+}
+
+.chat-input input {
+  margin-bottom: 0;
+}
+
+.send-btn {
+  width: 80px;
+}

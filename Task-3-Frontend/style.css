@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(54, 51, 250);
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    font-weight: bold;
+}
+
+table {
+    width: 80%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    /* Adds a border around the entire table grid */
+    border: 2px solid rgb(15, 15, 15); 
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    /* Adds vertical and horizontal grid lines to cells */
+    border: 1px solid white; 
+}
+
+th {
+    background-color: #ff09de;
+    color: white;
+}
+
+tr {
+    background-color: #8a77dd;
+}
+
+tr:hover {
+    background-color: #298afa;
+}
